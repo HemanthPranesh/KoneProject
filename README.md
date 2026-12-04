@@ -1,4 +1,4 @@
-# Ascend AI
+# LiftMind
 
 AI-Powered Elevator Maintenance Intelligence Platform
 
@@ -23,7 +23,7 @@ The system allows technicians to identify faults using either error codes or sym
 
 Traditional elevator maintenance often requires technicians to manually search documentation and interpret fault codes. This process can be time-consuming and heavily dependent on experience.
 
-Ascend AI aims to reduce troubleshooting time by combining fault diagnosis, AI-generated recommendations, and conversational assistance within a single platform.
+LiftMind aims to reduce troubleshooting time by combining fault diagnosis, AI-generated recommendations, and conversational assistance within a single platform.
 
 ## System Workflow
 
